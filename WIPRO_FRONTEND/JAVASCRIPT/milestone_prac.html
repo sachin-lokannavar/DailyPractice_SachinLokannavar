@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    // studentManager.js
+    class Student {
+      constructor(id, name, age, grade) {
+        //update the constructor
+        this.id = id;
+        this.name = name;
+        this.age = age;
+        this.grade = grade;
+      }
+    }
+
+    class StudentManager {
+      constructor() {
+        this.students = [];
+      }
+
+      addStudent(student) {
+        if (!student.id || !student.name || !student.age || !student.grade) {
+          return "Error: All student details (id, name, age, grade) are required.";
+        }
+
+        if (this.students.some(s => s.id === student.id)) {
+          return `Error: Student with id ${student.id} already exists.`;
+        }
+
+        this.students.push(student);
+        return `Success: Student "${student.name}" added to the system.`;
+      }
+
+      getStudentById(id) {
+        const student = this.students.find(s => s.id === id);
+
+        if (!student) {
+          return `Error: Student with id ${id} not found.`;
+        }
+        return student;
+      }
+
+      updateStudent(id, updatedInfo) {
+        const index = this.students.findIndex(s => s.id === id);
+
+        if (index === -1) {
+          return `Error: Student with id ${id} does not exist in the system.`;
+        }
+
+        this.students[index] = {
+          ...this.students[index],
+          ...updatedInfo,
+          id: id // Ensure id is not accidentally overwritten
+        };
+
+        return `Success: Student with id ${id} information updated.`;
+      }
+
+      deleteStudent(id) {
+        const index = this.students.findIndex(s => s.id === id);
+
+        if (index === -1) {
+          return `Error: Student with id ${id} does not exist in the system.`;
+        }
+
+        this.students.splice(index, 1);
+        return `Success: Student with id ${id} has been removed from the system.`;
+      }
+
+      getAllStudents() {
+        return this.students;
+      }
+    }
+
+    //module.exports = { Student, StudentManager };
+
+    console.log("Student Manager System Initialized");
+    const manager = new StudentManager();
+    console.log(manager.addStudent(new Student(1, "Alice", 20, "A")));
+    console.log(manager.addStudent(new Student(2, "Bob", 22, "B")));
+    console.log(manager.getAllStudents());
+    console.log(manager.getStudentById(1));
+    console.log(manager.updateStudent(1, { age: 21, grade: "A+" }));
+    console.log(manager.getStudentById(1));
+    console.log(manager.deleteStudent(2));
+    console.log(manager.getAllStudents());  
+  </script>
+</body>
+
+</html>

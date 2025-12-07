@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog - HTML Table</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+        .product-table {
+            width: 80%;
+            margin: 0 auto;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .product-table th, .product-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        .product-table th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .product-image {
+            max-width: 150px; /* Set a standard size for images */
+            height: auto;
+            display: block;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        .buy-link a {
+            text-decoration: none;
+            color: white;
+            background-color: #27ae60; /* Green button */
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .buy-link a:hover {
+            background-color: #2ecc71;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Featured Products for Sale 🛒</h1>
+
+    <table class="product-table">
+        <thead>
+            <tr>
+                <th>Product Image</th>
+                <th>Product Name</th>
+                <th>Price</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <img src="" alt="Mechanical Keyboard" class="product-image">
+                </td>
+                <td><strong>Mechanical Keyboard (Blue Switches)</strong></td>
+                <td>$79.99</td>
+                <td class="buy-link">
+                    <a href="/checkout/product-1" target="_blank">Buy Now</a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="" alt="Noise-Cancelling Headphones" class="product-image">
+                </td>
+                <td>Noise-Cancelling Headphones</td>
+                <td>$149.50</td>
+                <td class="buy-link">
+                    <a href="/checkout/product-2" target="_blank">Buy Now</a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="" alt="Smart Fitness Watch" class="product-image">
+                </td>
+                <td>Smart Fitness Watch (Series 6)</td>
+                <td>$99.00</td>
+                <td class="buy-link">
+                    <a href="/checkout/product-3" target="_blank">Buy Now</a>
+                </td>
+            </tr>
+
+            </tbody>
+    </table>
+
+</body>
+</html>

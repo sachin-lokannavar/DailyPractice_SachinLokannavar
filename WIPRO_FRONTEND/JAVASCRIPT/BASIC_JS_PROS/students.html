@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Report</title>
+</head>
+
+<body>
+
+    <!--
+    Automate the report card to generate for students based on their marks in 3 subjects
+    Each Data is stored as an object and the entire class is an array of students.
+    1. add data type validation (where marks must be numbers or float not strings )
+    2. Validate the name as string
+    3. skip the invalid records or show warnings
+    4. compute and display the report with extra functionality like scholarship or allowance for high grade -->
+    <script>
+        const students = [];
+
+        function isValidStudent(student) {
+            if (typeof student.name != "string") {
+                console.warn("Invalid name entered : " + student);
+                return false;
+            }
+
+        }
+
+        //validation for marks 
+
+        function calculateAverage(marks) {
+            let Average = 0;
+            for (let i = 0; i < marks.length; i++) {
+                Average += marks[i];
+                
+            }
+            return Average / marks.length;
+        }
+
+        function getGrade(avg) {
+            let grade = '';
+            if (avg >= 90)
+                grade = 'A';
+            else if (avg >= 80)
+                grade = 'B';
+            else if (avg >= 70)
+                grade = 'C';
+            else
+                grade = 'D';
+            return grade;
+        }
+
+        function calculateTotalScholarship(grade) {
+            let scholarship = 0;
+            switch (grade) {
+                case 'A':
+                    scholarship = 1000;
+                    break;
+                case 'B':
+                    scholarship = 500;
+                    break;
+                case 'C':
+                    scholarship = 200;
+                    break;
+                default:
+                    scholarship = 0;
+            }
+            return scholarship;
+        }
+        function generateReport(student) {
+            for (let i = 0; i < student.length; i++) {
+                const newStudent = student[i];
+                if (!isValidStudent(newStudent)) {
+                    console.log("Skipping invalid student record: ", newStudent);
+                    continue;
+                }
+                const avg = calculateAverage(student.marks);
+                const grade = getGrade(avg);
+                const scholarship = calculateTotalScholarship(grade);
+                console.log(`Report for ${newStudent.name}: Average = ${avg}, Grade = ${grade}, Scholarship = ${scholarship}`);
+            }
+        }
+        generateReport(students);
+
+        let name = prompt("Enter student name:");
+        let marksInput = prompt("Enter marks for 3 subjects separated by commas:");
+        let marks = marksInput.split(',').map(mark => parseFloat(mark.trim()));
+        let student = { name: name, marks: marks };
+        students.push(student);
+        generateReport(students);
+
+    </script>
+    <!--   <script>
+
+        const numberDivision = (a, b) => a / b;
+
+        let a1 = prompt("Enter value of a");
+        let b1 = prompt("Enter value of b");
+        let result = numberDivision(a1, b1);
+        document.write("The value after division : " + result);
+    </script> -->
+
+</body>
+
+</html>

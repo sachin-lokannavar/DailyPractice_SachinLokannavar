@@ -1,0 +1,51 @@
+<!--Activity : Create a Employee Performance Tracker by calculating Total No. of Years of all Employees , filter grade wise performance and increment the bonus by 30% grade wise   -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Performance</title>
+</head>
+<body>
+    <script>
+        const employees = [
+            { name: "ABC" , yearsOfService: 5, grade: 'A+' },
+            { name: "DEF" , yearsOfService: 3, grade: 'B' },
+            { name: "GHI" , yearsOfService: 8, grade: 'A' },
+            { name: "JKL" , yearsOfService: 2, grade: 'C' },
+        ]
+        // Total No. of Years of all Employees
+        const totalYears = employees.reduce((total, emp) => total + emp.yearsOfService, 0);
+        console.log("Total No. of Years of all Employees: " + totalYears);
+        // Filter grade wise performance
+        const gradeAPlus = employees.filter(emp => emp.grade === 'A+');
+        console.log("Employees with grade A+: ", gradeAPlus);
+        const gradeA = employees.filter(emp => emp.grade === 'A');
+        console.log("Employees with grade A: ", gradeA);
+        const gradeB = employees.filter(emp => emp.grade === 'B');
+        console.log("Employees with grade B: ", gradeB);
+        const gradeC = employees.filter(emp => emp.grade === 'C');
+        console.log("Employees with grade C: ", gradeC);
+        // Increment the bonus by 30% grade wise
+        const bonusIncrement = employees.map(emp => {
+            let bonus = 0;
+            switch (emp.grade) {
+                case 'A+':
+                    bonus = 3000;
+                    break;
+                case 'A':
+                    bonus = 2000;
+                    break;
+                case 'B':
+                    bonus = 1000;
+                    break;
+                case 'C':
+                    bonus = 500;
+                    break;
+            }
+            return { ...emp, bonus: bonus + (bonus * 0.3) };
+        });
+        console.log("Employees with incremented bonus: ", bonusIncrement);
+    </script>
+</body>
+</html>

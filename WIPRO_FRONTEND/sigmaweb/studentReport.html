@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Report Card</title>
+  <style>
+    body {
+      color: rgb(12, 12, 12);
+        font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    input, button {
+      margin: 5px 0;
+      padding: 8px;
+    }
+    .report {
+      margin-top: 20px;
+      border-top: 1px solid #ccc;
+      padding-top: 10px;
+    }
+    .warning {
+      color: red;
+    }
+    form {
+      margin-bottom: 20px;
+      color: burlywood;
+    }
+    
+  </style>
+</head>
+<body>
+
+  <h2>Student Report Card Generator</h2>
+
+  <form id="studentForm">
+    <label>Student Name:</label><br/>
+    <input type="text" id="name" required /><br/>
+
+    <label>Marks (comma-separated for 3 subjects):</label><br/>
+    <input type="text" id="marks" placeholder="e.g. 85, 90, 78" required /><br/>
+
+    <button type="submit">Generate Report</button>
+  </form>
+
+  <div id="warnings" class="warning"></div>
+  <div id="reportCards" class="report"></div>
+
+  <script>
+    const students = [];
+
+    function isValidStudent(student) {
+      if (typeof student.name !== "string" || student.name.trim() === "") {
+        return "Invalid name.";
+      }
+
+      if (!Array.isArray(student.marks) || student.marks.length !== 3) {
+        return "Please enter exactly 3 marks.";
+      }
+
+      for (let mark of student.marks) {
+        if (typeof mark !== "number" || isNaN(mark)) {
+          return "All marks must be valid numbers.";
+        }
+      }
+
+      return true;
+    }
+
+    function calculateAverage(marks) {
+      return marks.reduce((sum, m) => sum + m, 0) / marks.length;
+    }
+
+    function getGrade(avg) {
+      if (avg >= 90) return 'A';
+      else if (avg >= 80) return 'B';
+      else if (avg >= 70) return 'C';
+      else return 'D';
+    }
+
+    function calculateScholarship(grade) {
+      switch (grade) {
+        case 'A': return 1000;
+        case 'B': return 500;
+        case 'C': return 200;
+        default: return 0;
+      }
+    }
+
+    function displayReport(student, avg, grade, scholarship) {
+      const reportDiv = document.getElementById("reportCards");
+      const report = document.createElement("div");
+      report.innerHTML = `
+        <strong>${student.name}</strong><br/>
+        Marks: ${student.marks.join(", ")}<br/>
+        Average: ${avg.toFixed(2)}<br/>
+        Grade: ${grade}<br/>
+        Scholarship: ₹${scholarship}<br/><br/>
+      `;
+      reportDiv.appendChild(report);
+    }
+
+    document.getElementById("studentForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("warnings").textContent = "";
+
+      const name = document.getElementById("name").value.trim();
+      const marksInput = document.getElementById("marks").value;
+      const marks = marksInput.split(",").map(m => parseFloat(m.trim()));
+
+      const student = { name, marks };
+      const validation = isValidStudent(student);
+
+      if (validation === true) {
+        students.push(student);
+        const avg = calculateAverage(student.marks);
+        const grade = getGrade(avg);
+        const scholarship = calculateScholarship(grade);
+        displayReport(student, avg, grade, scholarship);
+        document.getElementById("studentForm").reset();
+      } else {
+        document.getElementById("warnings").textContent = validation;
+      }
+    });
+  </script>
+
+</body>
+</html>

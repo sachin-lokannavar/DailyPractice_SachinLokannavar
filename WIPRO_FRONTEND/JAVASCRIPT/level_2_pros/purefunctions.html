@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PURE FUNCTIONS</title>
+</head>
+<body>
+    <script>
+        const salariesOfEmp = [3000, 4000, 5000, 6000, 7000];
+        //pure function
+        const newsalariesOfEmp = salariesOfEmp.map(sal => sal+1000);
+        const hoghlypaidEmp = salariesOfEmp.filter(sal => sal > 4500);
+        const totalSalary = salariesOfEmp.reduce((acc, sal) => acc + sal, 0);
+        console.log("Original Salaries: " + salariesOfEmp);
+        console.log("New Salaries: " + newsalariesOfEmp);
+        console.log("Highly Paid Employees: " + hoghlypaidEmp);
+                
+    </script>
+</body>
+</html>

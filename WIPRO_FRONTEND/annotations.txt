@@ -1,0 +1,45 @@
+1)XML Files --- (applicationContext.xml)
+ 
+In core java we use to write as :
+Allocator allocator = new Manager();
+Delegator delegate = new Delegate(allocator);
+Delegate.notifyUser();
+ 
+In XML Wiring we write in below format:
+Create an applicationContext.xml file in root folder
+<bean>
+ <bean id="allocator" class="com.dependencyinjection.Manager"/>
+ <bean id="delegate" class="com.dependencyinjection.Delegate">
+<constructor-arg ref="allocator"/>   // constructor based injection
+</bean>
+ 
+ 
+In JavaConfig we write in below format:
+ 
+@Bean
+Allocator allocator(){
+return new Manager();  // Its returning Manager object
+}
+ 
+@Bean
+Delegate delegate(Allocator allocator)
+{
+return new Delegate(allocator);
+}
+ 
+ 
+   3) Annotation Based configuration the format is below:
+ 
+    @Service
+    class Manager implements Allocator{
+}
+ 
+@Component
+class Delegate
+{
+@Autowired
+Allocator allocator;
+}
+ 
+ 
+The objective is same for all configuration that Delegate gets a  Manager as Allocator.

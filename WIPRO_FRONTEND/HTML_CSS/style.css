@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(192, 164, 164);
+    color: rgb(8, 0, 0);
+}
+
+table{
+    border: 2px solid black;
+    border-collapse: collapse;
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+
+}
+h1 {
+    color: #333;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #050000;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #ff0202d0;
+}

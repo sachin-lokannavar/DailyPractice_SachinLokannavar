@@ -1,0 +1,7 @@
+This is file one
+This is file two
+This file contains some data.
+This file also contains some data.
+JAVA is a programming language.
+File handling is important in JAVA.
+JAVA is used in many applications.

@@ -1,0 +1,4 @@
+This is file two
+This file also contains some data.
+File handling is important in JAVA.
+JAVA is used in many applications.
