@@ -1,0 +1,5 @@
+package com.example.taskms.repository;
+
+public class UserRepository {
+
+}

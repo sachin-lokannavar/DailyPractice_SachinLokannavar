@@ -1,0 +1,6 @@
+#spring.application.name=EurekaOrder
+server.port=8081
+spring.application.name=eureka-order
+
+# Register with EurekaDemo server
+eureka.client.service-url.defaultZone=http://localhost:8761/eureka/

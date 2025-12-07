@@ -1,0 +1,19 @@
+package com.example.repo;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import com.example.entity.User;
+import com.example.entity.Task;
+import java.util.Optional;
+import java.util.List;
+
+// ---------------------------------------------------------
+// Combined Repository File
+// ---------------------------------------------------------
+
+public interface UserRepository extends JpaRepository<User, Long> {
+    Optional<User> findByUsername(String username);
+}
+
+public interface TaskRepository extends JpaRepository<Task, Long> {
+    List<Task> findByAssignedTo(String username);
+}

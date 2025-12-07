@@ -1,0 +1,6 @@
+com\example\repo\ContactRepo.class
+com\example\beans\Contact.class
+com\example\controller\ContactController.class
+com\example\ContactDataLoader.class
+com\example\service\ContactService.class
+com\example\ContactServiceApplication.class

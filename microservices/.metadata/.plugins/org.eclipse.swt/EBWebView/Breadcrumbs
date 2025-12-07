@@ -1,0 +1,95 @@
+0:27:33 Memory Pressure: Moderate
+0:27:43 Memory Pressure: Moderate
+0:27:53 Memory Pressure: Moderate
+0:28:03 Memory Pressure: Moderate
+0:28:13 Memory Pressure: Moderate
+0:28:23 Memory Pressure: Moderate
+0:28:33 Memory Pressure: Moderate
+0:28:43 Memory Pressure: Moderate
+0:30:28 Memory Pressure: Moderate
+0:30:48 Memory Pressure: Moderate
+0:31:03 Memory Pressure: Moderate
+0:31:13 Memory Pressure: Moderate
+0:31:23 Memory Pressure: Moderate
+0:31:33 Memory Pressure: Moderate
+0:31:43 Memory Pressure: Moderate
+0:31:53 Memory Pressure: Moderate
+0:35:08 Memory Pressure: Moderate
+0:35:49 Memory Pressure: Moderate
+0:36:04 Memory Pressure: Moderate
+0:36:14 Memory Pressure: Moderate
+0:36:24 Memory Pressure: Moderate
+0:36:34 Memory Pressure: Moderate
+0:36:49 Memory Pressure: Moderate
+0:40:19 Memory Pressure: Moderate
+0:40:29 Memory Pressure: Moderate
+0:40:39 Memory Pressure: Moderate
+0:40:49 Memory Pressure: Moderate
+0:40:59 Memory Pressure: Moderate
+0:41:09 Memory Pressure: Moderate
+0:41:19 Memory Pressure: Moderate
+0:41:29 Memory Pressure: Moderate
+0:41:39 Memory Pressure: Moderate
+0:41:49 Memory Pressure: Moderate
+0:43:35 Memory Pressure: Moderate
+0:43:45 Memory Pressure: Moderate
+0:45:10 Memory Pressure: Moderate
+0:46:20 Memory Pressure: Moderate
+0:46:30 Memory Pressure: Moderate
+0:46:40 Memory Pressure: Moderate
+0:46:50 Memory Pressure: Moderate
+0:47:00 Memory Pressure: Moderate
+0:47:30 Memory Pressure: Moderate
+0:47:40 Memory Pressure: Moderate
+0:47:50 Memory Pressure: Moderate
+0:48:00 Memory Pressure: Moderate
+0:48:10 Memory Pressure: Moderate
+0:48:30 Memory Pressure: Moderate
+0:48:40 Memory Pressure: Moderate
+0:48:51 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:48:51 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
+0:48:51 Microsoft.Shutdown.OnWindowClosing
+0:48:51 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:48:51 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:48:51 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+0:48:51 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+0:48:51 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:48:51 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+0:48:51 Microsoft.Shutdown.TabStripModel.CloseTabs
+0:48:51 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+0:48:51 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+0:48:51 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+0:48:51 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+0:48:51 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+0:48:51 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+0:48:51 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+0:48:51 Tab1 RenderProcessGone
+0:48:51 Microsoft.UnloadController.ClearUnloadState
+0:48:51 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+0:48:51 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+0:48:51 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+0:48:51 Microsoft.UnloadController.ClearUnloadState
+0:48:51 Browser1 Close Tab1 at 0
+0:48:51 Tab1 WebContentsDestroyed
+0:48:51 Microsoft.UnloadController.TabStripEmpty
+0:48:51 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:48:51 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:48:51 Microsoft.Shutdown.OnWindowClosing
+0:48:51 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:48:51 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:48:51 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:48:51 Widget Closed: BrowserWidget
+0:48:51 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:48:51 Microsoft.Shutdown.OnWindowClosing
+0:48:51 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+0:48:51 Microsoft.Shutdown.OnWindowClosing
+0:48:51 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+0:48:51 Microsoft.Last_Browser_Removed
+0:48:51 Microsoft.Shutdown.ShutdownIfNoBrowsers
+0:48:51 Microsoft.Shutdown.SetTryingToQuit_Quitting
+0:48:51 Microsoft.Shutdown.NotifyAppTerminating
+0:48:51 Microsoft.Shutdown.OnAppExiting
+0:48:51 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura
+0:48:51 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura.NotificationUIManager_StartShutdown
+0:48:51 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura.CloseAllSecondaryWidgets
+0:48:52 Shutdown
